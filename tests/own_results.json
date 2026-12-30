@@ -1,0 +1,307 @@
+[
+  {
+    "question": "How many earned leave days do employees get each year?",
+    "expected_section": "4.2 Earned leave",
+    "actual_section": "4.2 Earned leave",
+    "answer": "Each employee gets 21 days of earned leave (EL) per leave year. This amount increases by 1.75 days for each completed month of service. Unused EL can be carried over to the next leave year but will lapse on 31 December if it exceeds 35 days. Employees cannot take EL until they have completed their probation period.",
+    "expected_facts": [
+      "21 days",
+      "1.75 days per completed month"
+    ],
+    "matched_facts": [
+      "21 days"
+    ],
+    "should_refuse": false,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": false
+  },
+  {
+    "question": "Can I carry forward all my unused casual leaves?",
+    "expected_section": "4.1 Casual leave",
+    "actual_section": "4.1 Casual leave",
+    "answer": "No, you cannot carry forward all your unused casual leaves. According to Section 4.1 of the handbook, unused casual leave lapses on 31 December and cannot be carried forward or encashed.",
+    "expected_facts": [
+      "Unused casual leave lapses",
+      "Cannot be carried forward"
+    ],
+    "matched_facts": [
+      "Unused casual leave lapses",
+      "Cannot be carried forward"
+    ],
+    "should_refuse": false,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": true
+  },
+  {
+    "question": "Do I need a doctor's certificate if I am sick for four consecutive days?",
+    "expected_section": "4.3 Sick leave",
+    "actual_section": "4.3 Sick leave",
+    "answer": "Yes, you need a doctor's certificate if you are sick for four consecutive days.",
+    "expected_facts": [
+      "Medical certificate required",
+      "More than 3 consecutive days"
+    ],
+    "matched_facts": [],
+    "should_refuse": false,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": false
+  },
+  {
+    "question": "Is Wednesday allowed as a work-from-home day?",
+    "expected_section": "5.1 Hybrid work policy",
+    "actual_section": "5.1 Hybrid work policy",
+    "answer": "No, Wednesday is not allowed as a work-from-home day according to the handbook. The policy states that employees may work from home up to 3 days a week, but not on Wednesday, which is the anchor day when everyone comes to the office.",
+    "expected_facts": [
+      "Wednesday is the anchor day",
+      "Employees must come to the office"
+    ],
+    "matched_facts": [],
+    "should_refuse": false,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": false
+  },
+  {
+    "question": "How much internet allowance will I receive if I work from home one day every week?",
+    "expected_section": "5.3 Home internet allowance",
+    "actual_section": "5.3 Home internet allowance",
+    "answer": "According to the handbook, employees who work from home at least one day a week receive a home internet allowance of ₹1,000 per month, paid with the salary. This allowance is shown as a separate line on your payslip and stops when you move to full-time office work.",
+    "expected_facts": [
+      "1000",
+      "per month"
+    ],
+    "matched_facts": [
+      "per month"
+    ],
+    "should_refuse": false,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": false
+  },
+  {
+    "question": "Can I work from another Indian city for some days in a year?",
+    "expected_section": "5.4 Working from another city",
+    "actual_section": "5.4 Working from another city",
+    "answer": "Yes, you can work from another Indian city for up to 20 working days in a calendar year, provided you inform your manager a week in advance and record the location on the HR portal. However, working from outside India is not allowed due to tax and data protection rules.",
+    "expected_facts": [
+      "20 working days",
+      "calendar year"
+    ],
+    "matched_facts": [
+      "20 working days",
+      "calendar year"
+    ],
+    "should_refuse": false,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": true
+  },
+  {
+    "question": "I am grade G2 travelling to Pune. What are my daily allowance and hotel limit?",
+    "expected_section": "6.2 Domestic travel allowances",
+    "actual_section": "6.2 Domestic travel allowances",
+    "answer": "For a grade G2 employee traveling to Pune, the daily allowance is ₹1,050 and the hotel limit per night is ₹3,500.",
+    "expected_facts": [
+      "1050",
+      "3500"
+    ],
+    "matched_facts": [],
+    "should_refuse": false,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": false
+  },
+  {
+    "question": "Can I claim the kilometres when I drive my own car for official work?",
+    "expected_section": "6.5 Local travel and your own vehicle",
+    "actual_section": "6.5 Local travel and your own vehicle",
+    "answer": "Yes, you can claim the kilometres when you drive your own car for official work. According to Section 6.5 of the handbook, you can claim a fixed rate of ₹12 per kilometer for your own car. However, travel between your home and your usual office is not considered office work and cannot be claimed.",
+    "expected_facts": [
+      "12 per km"
+    ],
+    "matched_facts": [],
+    "should_refuse": false,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": false
+  },
+  {
+    "question": "What is the notice period for a confirmed G2 employee?",
+    "expected_section": "8.1 Notice period",
+    "actual_section": "8.1 Notice period",
+    "answer": "For a confirmed G2 employee, the notice period is 45 days.",
+    "expected_facts": [
+      "45 days"
+    ],
+    "matched_facts": [
+      "45 days"
+    ],
+    "should_refuse": false,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": true
+  },
+  {
+    "question": "I am on probation. How long is my notice period?",
+    "expected_section": "8.1 Notice period",
+    "actual_section": "8.1 Notice period",
+    "answer": "Your notice period as an employee on probation is 30 days.",
+    "expected_facts": [
+      "30 days"
+    ],
+    "matched_facts": [
+      "30 days"
+    ],
+    "should_refuse": false,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": true
+  },
+  {
+    "question": "Do interns receive their own permanent company laptop?",
+    "expected_section": "9.1 Your laptop",
+    "actual_section": "9.1 Your laptop",
+    "answer": "No, interns do not receive their own permanent company laptops. They are provided with a laptop from the shared pool, which they must return upon completion of their internship.",
+    "expected_facts": [
+      "Shared pool",
+      "Return at the end of the internship"
+    ],
+    "matched_facts": [
+      "Shared pool"
+    ],
+    "should_refuse": false,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": false
+  },
+  {
+    "question": "Who pays the premium for insurance covering my parents?",
+    "expected_section": "11.2 Cover for parents",
+    "actual_section": "11.2 Cover for parents",
+    "answer": "The premium for the parents' health insurance is paid by the employee, through a salary deduction.",
+    "expected_facts": [
+      "Employee pays",
+      "Salary deduction"
+    ],
+    "matched_facts": [
+      "Salary deduction"
+    ],
+    "should_refuse": false,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": false
+  },
+  {
+    "question": "At what age can employees get a free annual health check-up?",
+    "expected_section": "11.5 Annual health check-up",
+    "actual_section": "11.5 Annual health check-up",
+    "answer": "According to the handbook, employees aged 40 or above can receive a free annual health check-up at a partner clinic. Younger employees can book this check-up at a discounted price through the HR portal.",
+    "expected_facts": [
+      "40 or above",
+      "Free annual health check-up"
+    ],
+    "matched_facts": [
+      "40 or above",
+      "Free annual health check-up"
+    ],
+    "should_refuse": false,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": true
+  },
+  {
+    "question": "Is tea and coffee available free of charge at the office?",
+    "expected_section": "19.5 Pantry",
+    "actual_section": "19.5 Pantry",
+    "answer": "Yes, tea and coffee are available free of charge in the office pantry.",
+    "expected_facts": [
+      "Tea and coffee are free"
+    ],
+    "matched_facts": [],
+    "should_refuse": false,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": false
+  },
+  {
+    "question": "Are the last Fridays of the month holidays?",
+    "expected_section": "20.3 Wellbeing Fridays",
+    "actual_section": "20.3 Wellbeing Fridays",
+    "answer": "No, the last Fridays of the month are not holidays. They are well-being Fridays where internal meetings end by 15:00 for calm finishing of the week. These days do not constitute leave but are still considered working hours. The salary is typically paid on the last working day of the month, unless that day falls on a public holiday, in which case it would be paid on the working day before. Changes to bank details should be updated no later than the 20th of the month to ensure they take effect for the following month.",
+    "expected_facts": [
+      "Not leave",
+      "Employees are still working",
+      "Meetings end by 15:00"
+    ],
+    "matched_facts": [
+      "Meetings end by 15:00"
+    ],
+    "should_refuse": false,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": false
+  },
+  {
+    "question": "Does the company pay for my gym membership?",
+    "expected_section": null,
+    "actual_section": null,
+    "answer": "The current employee handbook does not provide enough information to answer this. Please ask HR.",
+    "expected_facts": [],
+    "matched_facts": [],
+    "should_refuse": true,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": true
+  },
+  {
+    "question": "Does the company provide free lunch to employees?",
+    "expected_section": null,
+    "actual_section": null,
+    "answer": "The current employee handbook does not provide enough information to answer this. Please ask HR.",
+    "expected_facts": [],
+    "matched_facts": [],
+    "should_refuse": true,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": true
+  },
+  {
+    "question": "Does the company provide pet insurance?",
+    "expected_section": null,
+    "actual_section": null,
+    "answer": "The current employee handbook does not provide enough information to answer this. Please ask HR.",
+    "expected_facts": [],
+    "matched_facts": [],
+    "should_refuse": true,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": true
+  },
+  {
+    "question": "Will the company reimburse my children's school fees?",
+    "expected_section": null,
+    "actual_section": null,
+    "answer": "The current employee handbook does not provide enough information to answer this. Please ask HR.",
+    "expected_facts": [],
+    "matched_facts": [],
+    "should_refuse": true,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": true
+  },
+  {
+    "question": "Is there a company allowance for childcare expenses?",
+    "expected_section": null,
+    "actual_section": null,
+    "answer": "The current employee handbook does not provide enough information to answer this. Please ask HR.",
+    "expected_facts": [],
+    "matched_facts": [],
+    "should_refuse": true,
+    "section_correct": true,
+    "refusal_correct": true,
+    "fact_correct": true
+  }
+]

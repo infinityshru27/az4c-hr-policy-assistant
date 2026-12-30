@@ -1,0 +1,17 @@
+# Generated assignment data
+data/handbook.md
+data/sample_qa.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example

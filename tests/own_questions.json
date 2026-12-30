@@ -1,0 +1,123 @@
+
+[
+  {
+    "question": "How many earned leave days do employees get each year?",
+    "expected_section": "4.2 Earned leave",
+    "expected_facts": ["21 days", "1.75 days per completed month"],
+    "should_refuse": false
+  },
+  {
+    "question": "Can I carry forward all my unused casual leaves?",
+    "expected_section": "4.1 Casual leave",
+    "expected_facts": ["Unused casual leave lapses", "Cannot be carried forward"],
+    "should_refuse": false
+  },
+  {
+    "question": "Do I need a doctor's certificate if I am sick for four consecutive days?",
+    "expected_section": "4.3 Sick leave",
+    "expected_facts": ["Medical certificate required", "More than 3 consecutive days"],
+    "should_refuse": false
+  },
+  {
+    "question": "Is Wednesday allowed as a work-from-home day?",
+    "expected_section": "5.1 Hybrid work policy",
+    "expected_facts": ["Wednesday is the anchor day", "Employees must come to the office"],
+    "should_refuse": false
+  },
+  {
+    "question": "How much internet allowance will I receive if I work from home one day every week?",
+    "expected_section": "5.3 Home internet allowance",
+    "expected_facts": ["1000", "per month"],
+    "should_refuse": false
+  },
+  {
+    "question": "Can I work from another Indian city for some days in a year?",
+    "expected_section": "5.4 Working from another city",
+    "expected_facts": ["20 working days", "calendar year"],
+    "should_refuse": false
+  },
+  {
+    "question": "I am grade G2 travelling to Pune. What are my daily allowance and hotel limit?",
+    "expected_section": "6.2 Domestic travel allowances",
+    "expected_facts": ["1050", "3500"],
+    "should_refuse": false
+  },
+  {
+    "question": "Can I claim the kilometres when I drive my own car for official work?",
+    "expected_section": "6.5 Local travel and your own vehicle",
+    "expected_facts": ["12 per km"],
+    "should_refuse": false
+  },
+  {
+    "question": "What is the notice period for a confirmed G2 employee?",
+    "expected_section": "8.1 Notice period",
+    "expected_facts": ["45 days"],
+    "should_refuse": false
+  },
+  {
+    "question": "I am on probation. How long is my notice period?",
+    "expected_section": "8.1 Notice period",
+    "expected_facts": ["30 days"],
+    "should_refuse": false
+  },
+  {
+    "question": "Do interns receive their own permanent company laptop?",
+    "expected_section": "9.1 Your laptop",
+    "expected_facts": ["Shared pool", "Return at the end of the internship"],
+    "should_refuse": false
+  },
+  {
+    "question": "Who pays the premium for insurance covering my parents?",
+    "expected_section": "11.2 Cover for parents",
+    "expected_facts": ["Employee pays", "Salary deduction"],
+    "should_refuse": false
+  },
+  {
+    "question": "At what age can employees get a free annual health check-up?",
+    "expected_section": "11.5 Annual health check-up",
+    "expected_facts": ["40 or above", "Free annual health check-up"],
+    "should_refuse": false
+  },
+  {
+    "question": "Is tea and coffee available free of charge at the office?",
+    "expected_section": "19.5 Pantry",
+    "expected_facts": ["Tea and coffee are free"],
+    "should_refuse": false
+  },
+  {
+    "question": "Are the last Fridays of the month holidays?",
+    "expected_section": "20.3 Wellbeing Fridays",
+    "expected_facts": ["Not leave", "Employees are still working", "Meetings end by 15:00"],
+    "should_refuse": false
+  },
+  {
+    "question": "Does the company pay for my gym membership?",
+    "expected_section": null,
+    "expected_facts": [],
+    "should_refuse": true
+  },
+  {
+    "question": "Does the company provide free lunch to employees?",
+    "expected_section": null,
+    "expected_facts": [],
+    "should_refuse": true
+  },
+  {
+    "question": "Does the company provide pet insurance?",
+    "expected_section": null,
+    "expected_facts": [],
+    "should_refuse": true
+  },
+  {
+    "question": "Will the company reimburse my children's school fees?",
+    "expected_section": null,
+    "expected_facts": [],
+    "should_refuse": true
+  },
+  {
+    "question": "Is there a company allowance for childcare expenses?",
+    "expected_section": null,
+    "expected_facts": [],
+    "should_refuse": true
+  }
+]
